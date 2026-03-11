@@ -1,0 +1,84 @@
+# SADTV — 
+## Complete IPTV Package · Technical Deployment Guide
+
+---
+
+## 🗂️ Server Directory Structure
+
+```
+/var/www/sadtv/
+├── live/
+│   ├── index.m3u8              ← Live SADTV broadcast
+│   └── doubt_session/
+│       └── index.m3u8          ← Live doubt clearing
+├── promo/
+│   ├── intro_1080p/
+│   │   └── index.m3u8
+│   └── intro_4k/
+│       └── index.m3u8
+├── updates/
+│   ├── syllabus_2025/
+│   │   └── notice.m3u8
+│   └── exam_schedule/
+│       └── index.m3u8
+├── videos/
+│   ├── math/
+│   │   ├── class9/ch01–ch15/
+│   │   └── class10/ch01–ch15/
+│   ├── physics/
+│   │   ├── class9/ch01–ch05/
+│   │   └── class10/ch01–ch05/
+│   ├── chemistry/
+│   │   ├── class9/ch01–ch05/
+│   │   └── class10/ch01–ch05/
+│   ├── biology/
+│   │   ├── class9/ch01–ch05/
+│   │   └── class10/ch01–ch05/
+│   ├── english/
+│   └── sst/
+├── tests/
+│   └── mock/
+│       ├── math/index.m3u8
+│       └── science/index.m3u8
+├── audio/
+│   ├── stereo/index.m3u8
+│   ├── dolby51/index.m3u8
+│   └── hindi/index.m3u8
+├── SADTV_playlist.m3u          ← Master playlist file
+├── epg.xml                     ← Electronic Program Guide
+└── logo.png                    ← SADTV channel logo
+```
+
+
+
+## 📺 Compatible IPTV Players
+
+| Platform | App | M3U Support | Notes |
+|----------|-----|-------------|-------|
+| Android TV | IPTV Smarters Pro |  | Best for STB |
+| Android | TiviMate |  | Feature-rich |
+| iOS / iPadOS | GSE Smart IPTV |  | |
+| Windows | VLC Media Player |  | Free |
+| macOS | Infuse 7 |  | |
+| Smart TV (Samsung/LG) | Smart IPTV |  | |
+| Amazon Fire TV | SS IPTV |  | |
+| Kodi | PVR IPTV Simple |  | With EPG |
+| Web Browser | SADTV_IPTV_Portal.html | | Included |
+
+
+
+## 🎨 Brand Identity
+
+```
+Brand Name   :  SADTV — Samadhan Academy Digital Television
+Tagline      :  "Learning Made Simple"
+Primary Color:  Cyan      #00d4ff
+Accent Color :  Orange    #ff6b2b  
+Background   :  Deep Navy #04060f
+Gold Accent  :  Gold      #f5c842
+Fonts        :  Rajdhani (display) · Exo 2 (body) · JetBrains Mono (code/data)
+Logo Shape   :  Dual-ring orbital icon with SADTV monogram
+```
+
+
+*SADTV  · All rights reserved © 2025*
